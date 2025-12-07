@@ -1,0 +1,5 @@
+{
+  "name": "Mawarid AI - HR Assistant",
+  "description": "An Arabic-first HR automation tool powered by Gemini to assist with drafting emails, answering employee inquiries, and generating interview questions.",
+  "requestFramePermissions": []
+}
